@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:57:36.927Z",
+ "updatedAt": "2026-12-19T12:27:48.945Z",
  "ru": {
   "named": 282993,
   "asOf": "2026-10-23",
@@ -649,8 +649,8 @@
   "url": "https://ualosses.org/en/statistics/"
  },
  "equip": {
-  "asOf": "2026-12-18",
-  "day": 1758,
+  "asOf": "2026-12-19",
+  "day": 1759,
   "source": "Oryx",
   "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
   "summary": {
@@ -828,7 +828,7 @@
     0
    ],
    [
-    "2026-12-18",
+    "2026-12-19",
     0,
     1,
     0,
@@ -966,7 +966,7 @@
     null
    ],
    [
-    "2026-12-18",
+    "2026-12-19",
     4464,
     9766,
     1879,
@@ -985,8 +985,8 @@
   ]
  },
  "equipUa": {
-  "asOf": "2026-12-18",
-  "day": 1758,
+  "asOf": "2026-12-19",
+  "day": 1759,
   "source": "Oryx",
   "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
   "summary": {
@@ -1113,7 +1113,7 @@
     0
    ],
    [
-    "2026-12-18",
+    "2026-12-19",
     1,
     4,
     3,
@@ -1200,7 +1200,7 @@
     null
    ],
    [
-    "2026-12-18",
+    "2026-12-19",
     1477,
     4716,
     1360,
