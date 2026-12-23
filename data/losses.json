@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:43:56.965Z",
+ "updatedAt": "2026-12-23T13:59:14.937Z",
  "ru": {
   "named": 282993,
   "asOf": "2026-10-23",
@@ -649,15 +649,15 @@
   "url": "https://ualosses.org/en/statistics/"
  },
  "equip": {
-  "asOf": "2026-12-20",
-  "day": 1760,
+  "asOf": "2026-12-23",
+  "day": 1763,
   "source": "Oryx",
   "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
   "summary": {
-   "total": 24365,
-   "destroyed": 19317,
-   "damaged": 1013,
-   "abandoned": 1193,
+   "total": 24404,
+   "destroyed": 19353,
+   "damaged": 1014,
+   "abandoned": 1195,
    "captured": 2842
   },
   "fields": [
@@ -677,14 +677,14 @@
    "submarines"
   ],
   "totals": {
-   "tanks": 4464,
-   "armoured_fighting_vehicles": 9766,
-   "artillery_systems": 1879,
-   "mlrs": 653,
+   "tanks": 4466,
+   "armoured_fighting_vehicles": 9780,
+   "artillery_systems": 1893,
+   "mlrs": 654,
    "aa_warfare_systems": 554,
    "planes": 210,
-   "helicopters": 188,
-   "vehicles_fuel_tanks": 5218,
+   "helicopters": 189,
+   "vehicles_fuel_tanks": 5225,
    "warships_cutters": 41,
    "cruise_missiles": null,
    "uav_systems": 26,
@@ -693,15 +693,15 @@
    "submarines": null
   },
   "destroyed": {
-   "tanks": 3369,
-   "armoured_fighting_vehicles": 7880,
-   "artillery_systems": 1432,
-   "mlrs": 549,
+   "tanks": 3370,
+   "armoured_fighting_vehicles": 7893,
+   "artillery_systems": 1445,
+   "mlrs": 550,
    "aa_warfare_systems": 416,
    "planes": 179,
-   "helicopters": 148,
-   "vehicles_fuel_tanks": 4403,
-   "warships_cutters": 28,
+   "helicopters": 149,
+   "vehicles_fuel_tanks": 4410,
+   "warships_cutters": 27,
    "cruise_missiles": null,
    "uav_systems": 22,
    "special_military_equip": 870,
@@ -709,14 +709,14 @@
    "submarines": null
   },
   "increase": {
-   "tanks": 0,
-   "armoured_fighting_vehicles": 1,
-   "artillery_systems": 0,
-   "mlrs": 0,
+   "tanks": 2,
+   "armoured_fighting_vehicles": 14,
+   "artillery_systems": 14,
+   "mlrs": 1,
    "aa_warfare_systems": 0,
    "planes": 0,
-   "helicopters": 0,
-   "vehicles_fuel_tanks": 0,
+   "helicopters": 1,
+   "vehicles_fuel_tanks": 7,
    "warships_cutters": 0,
    "cruise_missiles": 0,
    "uav_systems": 0,
@@ -837,6 +837,23 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "2026-12-23",
+    2,
+    14,
+    14,
+    1,
+    0,
+    0,
+    1,
+    7,
     0,
     0,
     0,
@@ -981,12 +998,29 @@
     1319,
     47,
     null
+   ],
+   [
+    "2026-12-23",
+    4466,
+    9780,
+    1893,
+    654,
+    554,
+    210,
+    189,
+    5225,
+    41,
+    null,
+    26,
+    1319,
+    47,
+    null
    ]
   ]
  },
  "equipUa": {
-  "asOf": "2026-12-21",
-  "day": 1761,
+  "asOf": "2026-12-23",
+  "day": 1763,
   "source": "Oryx",
   "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-ukrainian.html",
   "summary": {
@@ -1130,7 +1164,7 @@
     0
    ],
    [
-    "2026-12-21",
+    "2026-12-23",
     3,
     11,
     10,
@@ -1234,7 +1268,7 @@
     null
    ],
    [
-    "2026-12-21",
+    "2026-12-23",
     1480,
     4727,
     1370,
